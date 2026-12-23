@@ -1,0 +1,9 @@
+/gator
+*.exe
+*.out
+*.test
+coverage.html
+.env
+.DS_Store
+.vscode/
+.idea/
